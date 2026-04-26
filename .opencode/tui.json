@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/tui.json",
+  "plugin": [
+    [
+      "/home/tim/projects/wait_plugin/dist/tui.js",
+      {
+        "enabled": true
+      }
+    ]
+  ],
+  "plugin_enabled": {
+    "wait.plugin.tui": true
+  }
+}

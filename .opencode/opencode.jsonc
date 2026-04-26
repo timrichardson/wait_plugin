@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    [
+      "/home/tim/projects/wait_plugin/dist/server.js",
+      {
+        "enabled": true,
+        "releaseTimeout": 15000
+      }
+    ]
+  ]
+}
